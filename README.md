@@ -66,6 +66,7 @@ Open-source frameworks provide transparent, self-hosted, and CI-friendly metrics
 | **[Agenta](https://github.com/agenta-ai/agenta)** | [![Agenta Stars](https://img.shields.io/github/stars/agenta-ai/agenta?style=social&color=white)](https://github.com/agenta-ai/agenta/stargazers) | BSD-3-Clause | Developer-centric LLM evaluation, prompt management & playground framework |
 | **[TruLens](https://github.com/truera/trulens)** | [![TruLens Stars](https://img.shields.io/github/stars/truera/trulens?style=social&color=white)](https://github.com/truera/trulens/stargazers) | Apache-2.0 | Instrumentation & feedback function evaluation library for RAG and agents |
 | **[UpTrain](https://github.com/uptrain-ai/uptrain)** | [![UpTrain Stars](https://img.shields.io/github/stars/uptrain-ai/uptrain?style=social&color=white)](https://github.com/uptrain-ai/uptrain/stargazers) | Apache-2.0 | Open-source LLM evaluation toolkit for monitoring checks & root-cause analysis |
+| **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)** | [![GitHub Stars](https://img.shields.io/github/stars/neomundi-io/n8n-nodes-neomundi?style=social)](https://github.com/neomundi-io/n8n-nodes-neomundi/stargazers) | MIT | Compare recorded model observations across n8n mission manifests and reproduce a step-level difference with the included local example. |
 
 ---
 
